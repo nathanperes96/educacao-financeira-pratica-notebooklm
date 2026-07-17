@@ -2,8 +2,7 @@
 
 Este repositório contém a entrega do meu desafio de projeto da DIO (Digital Innovation One). Aqui, utilizei o **NotebookLM** para criar um caderno de estudos focado em **Educação Financeira Prática**. 
 
-Como inspiração e mentor intelectual para este caderno, adotei a filosofia do **"Primo Pobre" (Eduardo Feldberg)**: uma abordagem sem termos técnicos difíceis, focada em quem veio de baixo, 
-precisa dar a volta por cima, quitar dívidas e fazer o dinheiro trabalhar a seu favor através de investimentos simples e seguros.
+Como inspiração e mentor intelectual para este caderno, adotei a filosofia do **"Primo Pobre" (Eduardo Feldberg)**: uma abordagem sem termos técnicos difíceis, focada em quem veio de baixo, precisa dar a volta por cima, quitar dívidas e fazer o dinheiro trabalhar a seu favor através de investimentos simples e seguros.
 
 ---
 
@@ -20,11 +19,23 @@ A maioria dos materiais de investimentos parece feita para quem já é rico. Est
 
 ## 📚 2. Curadoria de Fontes (Carregadas no NotebookLM)
 
-Para que o NotebookLM pudesse me responder com precisão e segurança, alimentei o sistema com fontes oficiais e guias de linguagem simples:
+Para alimentar o caderno temático e garantir que a inteligência artificial absorvesse a filosofia e a metodologia prática do **Eduardo Feldberg (Primo Pobre)**, foram selecionadas e carregadas as seguintes fontes multimídia e textuais:
 
-1. **[Guia PDF] Caderno de Educação Financeira (Banco Central do Brasil):** Focado em gestão de despesas e orçamento familiar.
-2. **[Artigo de Blog] Como Funciona o Tesouro Direto para Iniciantes:** Um guia passo a passo ensinando a investir a partir de R$ 30.
-3. **[Guia de Bolso] Como Organizar Suas Dívidas:** Material prático sobre priorização de pagamento de juros e renegociação.
+1. **🎥 Vídeo (YouTube) | 12 LIÇÕES RÁPIDAS pra SAIR DA POBREZA**
+    * *Descrição:* Recorte estratégico com os pilares fundamentais de mudança de mentalidade e comportamento para estancar dívidas rapidamente.
+    * *Link de Acesso:* [Assistir no YouTube](https://www.youtube.com/watch?v=2WJXm9VSgII)
+2. **🎥 Vídeo (YouTube) | AULA DE EDUCAÇÃO FINANCEIRA**
+    * *Descrição:* Um guia completo e sem rodeios técnicos sobre como o dinheiro funciona para o trabalhador comum, detalhando a organização do orçamento mensal.
+    * *Link de Acesso:* [Assistir no YouTube](https://www.youtube.com/watch?v=VLypOc9mdX8)
+3. **📄 PDF | Amostra_livro_primo_pobre.pdf**
+    * *Descrição:* Amostra oficial e legalizada do livro *"Deixe de Ser Pobre"*, onde o autor narra sua história de superação saindo da periferia e estabelece os primeiros conceitos de investimentos de Renda Fixa.
+    * *Link de Acesso:* [Download da Amostra Oficial](https://static1.squarespace.com/static/61439928d6eae0551a0c2e37/t/64c953babe57316bd119f6c9/1690915771407/deixe-de-ser-pobre-miolo-v10_sample.pdf)
+4. **🎥 Vídeo (YouTube) | PLANILHA DE ORGANIZAÇÃO FINANCEIRA GRÁTIS...**
+    * *Descrição:* Explicação em vídeo detalhando a dinâmica e o funcionamento prático da planilha de controle de gastos desenvolvida pelo canal.
+    * *Link de Acesso:* [Assistir no YouTube](https://www.youtube.com/watch?v=VLypOc9mdX8)
+5. **🌐 Site/Portal | Pobre Show | Educação Financeira para todos**
+    * *Descrição:* Artigos e recortes textuais extraídos do portal oficial do programa, focados em soluções acessíveis de controle financeiro familiar.
+    * *Link de Acesso:* [Acessar Portal Pobre Show](https://pobreshow.com.br/)
 
 ---
 
@@ -33,17 +44,17 @@ Para que o NotebookLM pudesse me responder com precisão e segurança, alimentei
 O segredo do NotebookLM foi ensinar a IA a "pensar" como alguém que entende a realidade do trabalhador, evitando termos de economista de terno e gravata.
 
 ### Teste de Prompt 1: Traduzindo o "Economês" (Tentativa e Erro)
-*   **Prompt Inicial (Muito formal):** *"O que é taxa Selic e como ela afeta a renda fixa?"*
-    *   **Resultado:** Uma resposta cheia de jargões técnicos difíceis de digerir.
-*   **Prompt Refinado (Focado na Persona):** *"Com base nos documentos carregados, aja como o 'Primo Pobre'. Me explique de forma simples, direta e bem-humorada por que deixar o dinheiro na poupança hoje em dia é um péssimo negócio e onde posso colocar minha reserva de emergência para render mais, sem correr riscos."*
-    *   **Resultado do NotebookLM:** A resposta explicou que a poupança perde para a inflação e indicou o CDB de liquidez diária de 100% do CDI, usando a analogia de que a poupança é "deixar o dinheiro mofando".
+* **Prompt Inicial (Muito formal):** *"O que é taxa Selic e como ela afeta a renda fixa?"*
+    * **Resultado:** Uma resposta cheia de jargões técnicos difíceis de digerir.
+* **Prompt Refinado (Focado na Persona):** *"Com base nos documentos carregados, aja como o 'Primo Pobre'. Me explique de forma simples, direta e bem-humorada por que deixar o dinheiro na poupança hoje em dia é um péssimo negócio e onde posso colocar minha reserva de emergência para render mais, sem correr riscos."*
+    * **Resultado do NotebookLM:** A resposta explicou que a poupança perde para a inflação e indicou o CDB de liquidez diária de 100% do CDI, usando a analogia de que a poupança é "deixar o dinheiro mofando".
 
 ### Teste de Prompt 2: O Plano de Ação
-*   **Prompt Utilizado:** *"Estou endividado no cartão de crédito e no cheque especial. Crie um passo a passo objetivo e realista, baseado estritamente nas nossas fontes, para eu priorizar meus pagamentos e voltar a ter paz."*
-    *   **Resultado:** A IA gerou um plano em 3 etapas: 1. Estancar o sangramento (parar de usar o cartão), 2. Mapear o juro mais alto (cartão primeiro, que é o vilão), 3. Propor portabilidade ou renegociação com o banco.
+* **Prompt Utilizado:** *"Estou endividado no cartão de crédito e no cheque especial. Crie um passo a passo objetivo e realista, baseado estritamente nas nossas fontes, para eu priorizar meus pagamentos e voltar a ter paz."*
+    * **Resultado:** A IA gerou um plano em 3 etapas: 1. Estancar o sangramento (parar de usar o cartão), 2. Mapear o juro mais alto (cartão primeiro, que é o vilão), 3. Propor portabilidade ou renegociação com o banco.
 
 ### 🤕 Cicatrizes de Combate (Troubleshooting):
-*   **O Desafio dos Valores:** No início, a IA tentava sugerir ações na Bolsa de Valores (ações, fundos imobiliários). **Solução:** Ajustei o prompt para travar o escopo: *"Desconsidere qualquer investimento de renda variável ou de alto risco. Foque apenas em segurança máxima para quem está montando a base do seu patrimônio."*
+* **O Desafio dos Valores:** No início, a IA tentava sugerir ações na Bolsa de Valores (ações, fundos imobiliários). **Solução:** Ajustei o prompt para travar o escopo: *"Desconsidere qualquer investimento de renda variável ou de alto risco. Foque apenas em segurança máxima para quem está montando a base do seu patrimônio."*
 
 ---
 
@@ -64,15 +75,16 @@ Quando você deve, os juros trabalham contra você e viram uma bola de neve. Qua
 
 ### 📝 Glossário do Trabalhador Investidor
 
-*   **Renda Fixa:** É quando você "empresta" seu dinheiro para um banco ou para o governo em troca de uma taxa de juros combinada. É o oposto de cassino/especulação; é previsível e seguro.
-*   **CDB (Certificado de Depósito Bancário):** Você empresta dinheiro para o banco e ele te devolve com juros. Para a reserva de emergência, procure sempre CDBs que paguem pelo menos **100% do CDI** e tenham **liquidez diária** (pode sacar a qualquer hora).
-*   **Liquidez:** É a velocidade com que você consegue transformar seu investimento de volta em dinheiro na sua mão. "Liquidez diária" significa que o dinheiro volta para sua conta no mesmo dia.
+* **Renda Fixa:** É quando você "empresta" seu dinheiro para um banco ou para o governo em troca de uma taxa de juros combinada. É o oposto de cassino/especulação; é previsível e seguro.
+* **CDB (Certificado de Depósito Bancário):** Você empresta dinheiro para o banco e ele te devolve com juros. Para a reserva de emergência, procure sempre CDBs que paguem pelo menos **100% do CDI** e tenham **liquidez diária** (pode sacar a qualquer hora).
+* **Liquidez:** É a velocidade com que você consegue transformar seu investimento de volta em dinheiro na sua mão. "Liquidez diária" significa que o dinheiro volta para sua conta no mesmo dia.
 
 ---
 
 ## 🛠️ 5. Prompts Reutilizáveis para Revisão
 
-Utilize estes prompts no seu NotebookLM para continuar estudando finanças de forma ativa:
+Utilize estes prompts estruturados no seu NotebookLM para simular cenários práticos e fixar o conhecimento de forma ativa:
 
 ```text
-PROMPT 1: "Aja como um amigo conselheiro financeiro de pés no chão. Analise o capítulo sobre 'Dívidas' do documento carregado e extraia as 3 principais mentiras que os bancos contam para nos manter endividados."
+PROMPT 1: Simulador de Orçamento Pé no Chão
+"Aja como o Primo Pobre. Com base nas diretrizes de organização financeira e divisão de porcentagens presentes nas fontes carregadas, monte uma tabela sugerindo como um trabalhador que ganha R$ 2.000 líquidos por mês deve priorizar e distribuir sua renda entre: Gastos Essenciais, Quitação de Dívidas (se houver), Reserva de Emergência e Pequeno Lazer. Use uma linguagem simples, motivadora e sem jargões corporativos."
